@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Responsif - Mersi</title>
+    <style>
+       * { box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; margin: 0; background: #f2f2f2; color: #333; }
+        header { background: #2563eb; color: white; text-align: center; padding: 30px 20px; }
+        nav a { display: block; color: white; padding: 6px; text-decoration: none; }
+        section { background: white; margin: 15px; padding: 20px; border-radius: 8px; }
+        input { width: 100%; padding: 8px; margin: 5px 0 12px; }
+        button { width: 100%; padding: 10px; background: #2563eb; color: white; border: none; }
+
+        @media (min-width: 768px) {
+            nav a { display: inline-block; }
+            section { max-width: 700px; margin: 15px auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portofolio Responsif-Mersi</h1>
+        <p>Mahasiswa Teknik Informatika</p>
+        <nav>
+            <a href="#profil">Profil</a>
+            <a href="#keahlian">Keahlian</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#login">Login</a>
+        </nav>
+    </header>
+
+    <section id="profil">
+        <h2>Profil</h2>
+        <p>Halo, saya Mersi. Saya sedang belajar membuat website menggunakan HTML, CSS, dan JavaScript.</p>
+    </section>
+
+    <section id="keahlian">
+        <h2>Keahlian</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript dasar</li>
+        </ul>
+    </section>
+
+    <section id="proyek">
+        <h2>Proyek</h2>
+        <ul>
+            <li>Website Portofolio</li>
+            <li>Kalkulator Sederhana</li>
+            <li>Daftar Kegiatan</li>
+        </ul>
+    </section>
+
+    <section id="login" class="login">
+        <h2>Login</h2>
+
+        <form action="" id="formlogin">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder="Masukan Username" required>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Masukan Password" required>
+
+            <button type="submit">Masuk</button>
+        </form>
+        <div id="pesan"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
